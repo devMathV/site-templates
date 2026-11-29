@@ -1,10 +1,14 @@
 import type { NextConfig } from 'next';
 
+const isGitHubPages = process.env.GITHUB_PAGES === 'true';
+const basePath = isGitHubPages ? '/site-templates/template-barbearia' : (process.env.NEXT_PUBLIC_BASE_PATH ?? '');
+const assetPrefix = isGitHubPages ? '/site-templates/template-barbearia/' : (process.env.NEXT_PUBLIC_BASE_PATH ?? '');
+
 const nextConfig: NextConfig = {
-  // GitHub Pages serves static files; the repository name prefixes project-site URLs.
   output: 'export',
   trailingSlash: true,
-  basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? '',
+  basePath,
+  assetPrefix,
   images: { unoptimized: true },
   poweredByHeader: false,
   outputFileTracingRoot: process.cwd(),
