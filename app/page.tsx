@@ -1,3 +1,5 @@
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
 const templates = [
   {
     id: 'barbearia',
@@ -6,7 +8,7 @@ const templates = [
     domain: 'Barbearia / Salão / Estética',
     description: 'Template para barbearia, salão de beleza ou estúdio de estética. Foco em agendamento via WhatsApp, serviços, galeria de cortes e avaliações.',
     features: ['Agendamento WhatsApp', 'Catálogo de serviços', 'Depoimentos', 'Horários e localização', 'Identidade visual própria'],
-    preview: '/template-barbearia/',
+    preview: `${basePath}/template-barbearia/`,
     tech: 'Next.js 15 · React 19 · TypeScript · Export estático',
     color: '#12304a',
     accent: '#f0a840',
@@ -18,7 +20,7 @@ const templates = [
     domain: 'Assistência técnica / Informática / Suporte TI',
     description: 'Template para assistência de computadores, redes e software. Atendimento próximo para casa e empresa, com fluxo de contato, serviços, processo e mapa.',
     features: ['Contato WhatsApp direto', '3 serviços principais', 'Passo a passo do atendimento', 'Mapa ilustrado da loja', 'Depoimentos ilustrativos'],
-    preview: '/template-tech-computer/',
+    preview: `${basePath}/template-tech-computer/`,
     tech: 'Next.js 15 · React 19 · TypeScript · Export estático',
     color: '#17344a',
     accent: '#b8ddcf',
@@ -82,7 +84,7 @@ export default function Home() {
               <a className="card-cta" href={t.preview} target="_blank" rel="noreferrer">
                 Ver preview <span aria-hidden="true">→</span>
               </a>
-              <a className="card-code" href={`https://github.com/devMathV/site-templates/tree/main/site-templates/template-${t.id}`} target="_blank" rel="noreferrer">
+              <a className="card-code" href={`https://github.com/devMathV/site-templates/tree/main/template-${t.id}`} target="_blank" rel="noreferrer">
                 Código no GitHub <span aria-hidden="true">↗</span>
               </a>
             </article>
@@ -97,11 +99,11 @@ export default function Home() {
         <div className="guidelines-grid">
           <article className="guideline">
             <h3>1. Escolha o template</h3>
-            <p>Cada pasta em <code>site-templates/template-*</code> é um projeto Next.js completo.</p>
+            <p>Cada pasta <code>template-*</code> é um projeto Next.js completo.</p>
           </article>
           <article className="guideline">
             <h3>2. Instale e desenvolva</h3>
-            <pre><code>cd site-templates/template-barbearia
+            <pre><code>cd template-barbearia
 npm install
 npm run dev</code></pre>
           </article>
@@ -111,9 +113,9 @@ npm run dev</code></pre>
           </article>
           <article className="guideline">
             <h3>4. Publique no GitHub Pages</h3>
-            <pre><code>npm run build
-# saída em out/
-# configure basePath se for site de projeto</code></pre>
+            <pre><code>cd template-barbearia
+GITHUB_PAGES=true npm run build
+# saída em out/</code></pre>
           </article>
         </div>
       </section>
@@ -128,7 +130,7 @@ npm run dev</code></pre>
           <li><strong>Exportação estática</strong> (<code>output: &apos;export&apos;</code>) para GitHub Pages</li>
           <li><strong>ESLint</strong> (next/core-web-vitals + next/typescript) + <strong>typecheck</strong> (tsc --noEmit)</li>
           <li><strong>Fonts</strong> Google Fonts (DM Sans + Space Grotesk) com <code>display: swap</code></li>
-          <li><strong>SEO</strong> metadata tipada, Open Graph, sitemap.xml, robots.txt, JSON-LD</li>
+          <li><strong>SEO dos templates</strong> metadata tipada, Open Graph, sitemap.xml, robots.txt e JSON-LD</li>
           <li><strong>Acessibilidade</strong> HTML semântico, foco visível, contraste, prefers-reduced-motion</li>
           <li><strong>Responsivo</strong> mobile-first, breakpoints em 940px, 680px, 380px</li>
         </ul>

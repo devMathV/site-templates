@@ -6,17 +6,16 @@ Coleção de templates prontos para sites institucionais, vitrines digitais e co
 
 | Template | Domínio | Preview | Código |
 |----------|---------|---------|--------|
-| **Barbearia** | Barbearia / Salão / Estética | [`/template-barbearia/`](./site-templates/template-barbearia/) | [Código](site-templates/template-barbearia/) |
-| **Tech Computer** | Assistência técnica / Informática | [`/template-tech-computer/`](./site-templates/template-tech-computer/) | [Código](site-templates/template-tech-computer/) |
+| **Barbearia** | Barbearia / Salão / Estética | [Preview](https://devMathV.github.io/site-templates/template-barbearia/) | [Código](./template-barbearia/) |
+| **Tech Computer** | Assistência técnica / Informática | [Preview](https://devMathV.github.io/site-templates/template-tech-computer/) | [Código](./template-tech-computer/) |
 
 ## Estrutura do repositório
 
 ```
 site-templates/
 ├── app/                    # Página índice (landing dos templates)
-├── site-templates/
-│   ├── template-barbearia/ # Template Barbearia
-│   └── template-tech-computer/ # Template Tech Computer
+├── template-barbearia/     # Projeto Next.js Barbearia
+├── template-tech-computer/ # Projeto Next.js Tech Computer
 └── .github/workflows/      # Deploy automático no GitHub Pages
 ```
 
@@ -31,7 +30,7 @@ npm run build      # Exporta para out/
 
 ### Template individual
 ```bash
-cd site-templates/template-barbearia
+cd template-barbearia
 npm install
 npm run dev        # http://localhost:3000
 npm run build      # Exporta para out/
@@ -52,14 +51,14 @@ O workflow `.github/workflows/deploy.yml` faz build de **todos** os templates e 
 
 ### Para usar como site de projeto (subdiretório)
 
-Cada template já configura `basePath` e `assetPrefix` automaticamente via `GITHUB_PAGES=true` no workflow. Para deploy manual:
+A página índice usa `NEXT_PUBLIC_BASE_PATH=/site-templates` no workflow para carregar os assets e montar os links de preview sob o caminho do repositório. Cada template configura seu próprio `basePath` e `assetPrefix` via `GITHUB_PAGES=true`. Para build manual dos templates:
 
 ```bash
 # Template Barbearia
-GITHUB_PAGES=true npm run build --prefix site-templates/template-barbearia
+GITHUB_PAGES=true npm run build --prefix template-barbearia
 
 # Template Tech Computer
-GITHUB_PAGES=true npm run build --prefix site-templates/template-tech-computer
+GITHUB_PAGES=true npm run build --prefix template-tech-computer
 ```
 
 ## Stack compartilhada

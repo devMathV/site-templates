@@ -34,7 +34,7 @@ jobs:
       - name: Build root index
         run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: ''
+          NEXT_PUBLIC_BASE_PATH: '/site-templates'
 
       - name: Install barbearia dependencies
         run: npm ci
