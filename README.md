@@ -8,15 +8,17 @@ Coleção de templates prontos para sites institucionais, vitrines digitais e co
 |----------|---------|---------|--------|
 | **Barbearia** | Barbearia / Salão / Estética | [Preview](https://devMathV.github.io/site-templates/template-barbearia/) | [Código](./template-barbearia/) |
 | **Tech Computer** | Assistência técnica / Informática | [Preview](https://devMathV.github.io/site-templates/template-tech-computer/) | [Código](./template-tech-computer/) |
+| **Fresh Hair** | Salão de beleza / Cabelo / Estética | [Preview](https://devMathV.github.io/site-templates/template-fresh-hair/) | [Código](./template-fresh-hair/) |
 
 ## Estrutura do repositório
 
 ```
 site-templates/
-├── app/                    # Página índice (landing dos templates)
-├── template-barbearia/     # Projeto Next.js Barbearia
-├── template-tech-computer/ # Projeto Next.js Tech Computer
-└── .github/workflows/      # Deploy automático no GitHub Pages
+├── app/                      # Página índice (landing dos templates)
+├── template-barbearia/       # Projeto Next.js Barbearia
+├── template-tech-computer/   # Projeto Next.js Tech Computer
+├── template-fresh-hair/      # Projeto Next.js Fresh Hair
+└── .github/workflows/        # Deploy automático no GitHub Pages
 ```
 
 ## Desenvolvimento local
@@ -43,6 +45,7 @@ O workflow `.github/workflows/deploy.yml` faz build de **todos** os templates e 
 - `https://devMathV.github.io/site-templates/` — Página índice
 - `https://devMathV.github.io/site-templates/template-barbearia/` — Template Barbearia
 - `https://devMathV.github.io/site-templates/template-tech-computer/` — Template Tech Computer
+- `https://devMathV.github.io/site-templates/template-fresh-hair/` — Template Fresh Hair
 
 ### Configuração necessária
 
@@ -59,6 +62,9 @@ GITHUB_PAGES=true npm run build --prefix template-barbearia
 
 # Template Tech Computer
 GITHUB_PAGES=true npm run build --prefix template-tech-computer
+
+# Template Fresh Hair
+GITHUB_PAGES=true npm run build --prefix template-fresh-hair
 ```
 
 ## Stack compartilhada

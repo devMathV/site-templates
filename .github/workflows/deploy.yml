@@ -56,6 +56,16 @@ jobs:
         env:
           GITHUB_PAGES: 'true'
 
+      - name: Install fresh-hair dependencies
+        run: npm ci
+        working-directory: template-fresh-hair
+
+      - name: Build fresh-hair template
+        run: npm run build
+        working-directory: template-fresh-hair
+        env:
+          GITHUB_PAGES: 'true'
+
       - name: Combine outputs
         run: |
           mkdir -p combined
@@ -64,6 +74,8 @@ jobs:
           cp -r template-barbearia/out/* combined/template-barbearia/
           mkdir -p combined/template-tech-computer
           cp -r template-tech-computer/out/* combined/template-tech-computer/
+          mkdir -p combined/template-fresh-hair
+          cp -r template-fresh-hair/out/* combined/template-fresh-hair/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

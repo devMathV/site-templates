@@ -25,6 +25,18 @@ const templates = [
     color: '#17344a',
     accent: '#b8ddcf',
   },
+  {
+    id: 'fresh-hair',
+    name: 'Fresh Hair',
+    tagline: 'Seu cabelo, cuidado com intenção.',
+    domain: 'Salão de beleza / Cabelo / Estética',
+    description: 'Template elegante para salão de beleza. Cortes, coloração, mechas, tratamentos e penteados com tabela de preços, depoimentos e agendamento WhatsApp.',
+    features: ['Agendamento WhatsApp', '6 serviços capilares', 'Tabela de preços', 'Depoimentos', 'Identidade visual editorial'],
+    preview: `${basePath}/template-fresh-hair/`,
+    tech: 'Next.js 15 · React 19 · TypeScript · Export estático',
+    color: '#321F2D',
+    accent: '#B99A68',
+  },
 ] as const;
 
 export default function Home() {
@@ -39,7 +51,7 @@ export default function Home() {
           </svg>
           <div>
             <h1 className="site-title">Site Templates</h1>
-            <p className="site-subtitle">Modelos institucionais prontos para Next.js + GitHub Pages</p>
+            <p className="site-subtitle">Modelos prontos para Next.js + GitHub Pages</p>
           </div>
         </div>
         <nav className="header-nav" aria-label="Navegação principal">
@@ -50,13 +62,13 @@ export default function Home() {
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-content">
-          <p className="eyebrow">COLEÇÃO DE TEMPLATES INSTITUCIONAIS</p>
+          <p className="eyebrow">COLEÇÃO DE TEMPLATES</p>
           <h1 id="hero-title">Sites que <em>funcionam</em> para negócios reais.</h1>
           <p className="hero-description">Templates com identidade visual própria, SEO configurado, acessibilidade e exportação estática. Cada template resolve um domínio específico — sem composição genérica.</p>
           <a className="button button-primary" href="#templates">Ver templates <span aria-hidden="true">→</span></a>
         </div>
         <div className="hero-stats" aria-label="Estatísticas da coleção">
-          <div className="stat"><span className="stat-value">2</span><span className="stat-label">Templates</span></div>
+          <div className="stat"><span className="stat-value">3</span><span className="stat-label">Templates</span></div>
           <div className="stat"><span className="stat-value">100%</span><span className="stat-label">TypeScript</span></div>
           <div className="stat"><span className="stat-value">Estático</span><span className="stat-label">GitHub Pages</span></div>
           <div className="stat"><span className="stat-value">A11y</span><span className="stat-label">Acessível</span></div>

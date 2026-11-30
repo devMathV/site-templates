@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#321F2D"/>
+  <g fill="none" stroke="#B99A68" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 180c0-55 45-100 100-100s100 45 100 100-45 100-100 100" stroke-width="4"/>
+    <path d="M1000 450c0 55-45 100-100 100s-100-45-100-100 45-100 100-100" stroke-width="4"/>
+    <path d="M600 180v270" stroke-width="3" opacity="0.5"/>
+    <circle cx="600" cy="180" r="4" fill="#B77B7D"/>
+    <circle cx="600" cy="450" r="4" fill="#B77B7D"/>
+  </g>
+  <text x="600" y="310" font-family="Georgia, serif" font-size="56" font-weight="600" fill="#F7F2EA" text-anchor="middle" letter-spacing="-1">Fresh Hair</text>
+  <text x="600" y="380" font-family="Georgia, serif" font-size="28" fill="#B77B7D" text-anchor="middle" letter-spacing="4">SALÃO DE BELEZA · RECIFE</text>
+  <text x="600" y="520" font-family="system-ui, sans-serif" font-size="18" fill="rgba(247,242,234,0.6)" text-anchor="middle" letter-spacing="2">CORTE · COR · TRATAMENTO · PENTEADOS</text>
+</svg>

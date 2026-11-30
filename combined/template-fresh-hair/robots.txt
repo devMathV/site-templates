@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://devmathv.github.io/site-templates/template-fresh-hair/sitemap.xml
